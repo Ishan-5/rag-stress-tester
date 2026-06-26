@@ -1,0 +1,12 @@
+myenv/
+.env
+__pycache__/
+*.pyc
+*.pyo
+data/raw/
+results/logs/
+.DS_Store
+*.egg-info/
+dist/
+build/
+.ipynb_checkpoints/
