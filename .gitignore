@@ -10,3 +10,4 @@ results/logs/
 dist/
 build/
 .ipynb_checkpoints/
+results/chroma/
